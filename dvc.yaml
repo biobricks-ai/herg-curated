@@ -1,0 +1,11 @@
+stages:
+  download:
+    cmd: python stages/01_download.py
+    outs:
+      - download/hERG_Dataset.csv
+  build:
+    cmd: python stages/02_build.py
+    deps:
+      - download/hERG_Dataset.csv
+    outs:
+      - brick/herg_curated.parquet

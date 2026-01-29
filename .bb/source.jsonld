@@ -1,0 +1,8 @@
+{
+    "@context": "https://schema.org",
+    "@type": "Dataset",
+    "name": "herg-curated",
+    "description": "A highly curated dataset of 8,879 unique molecular compounds with hERG activity, gathered from ChEMBL, PubChem, and literature. Includes SMILES and activity labels.",
+    "url": "https://zenodo.org/records/5807719",
+    "license": "https://creativecommons.org/licenses/by/4.0/"
+}

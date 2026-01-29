@@ -1,0 +1,21 @@
+schema: '2.0'
+stages:
+  download:
+    cmd: python stages/01_download.py
+    outs:
+    - path: download/hERG_Dataset.csv
+      hash: md5
+      md5: e855a8ff1e00064b501f5a2235ee9c61
+      size: 732220
+  build:
+    cmd: python stages/02_build.py
+    deps:
+    - path: download/hERG_Dataset.csv
+      hash: md5
+      md5: e855a8ff1e00064b501f5a2235ee9c61
+      size: 732220
+    outs:
+    - path: brick/herg_curated.parquet
+      hash: md5
+      md5: 91c17ee2859eb02163ae6b46a3794ac3
+      size: 289365
